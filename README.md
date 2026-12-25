@@ -10,17 +10,20 @@ I assess web applications for security vulnerabilities, build Python backend ser
 
 ### Core Focus
 
-- **Web Penetration Testing:** Web application security assessment, OWASP Top 10 testing, and Burp Suite analysis
-- **Python & Backend Development:** Clean, high-performance APIs with Python and FastAPI on Linux
-- **Telegram Bots:** Automated bots, webhook-driven services, and backend integrations
+- **Web Pentesting:** Web application security assessment, OWASP Top 10 testing, and Burp Suite analysis
+- **Python Developing:** Clean, maintainable backend services, scripting, and automation
+- **Linux:** Server administration, command-line workflows, and deployment environments
+- **Telegram Bot Development:** Automated bots, webhook-driven services, and backend integrations
+- **FastAPI:** High-performance REST APIs and modern backend services
 
 ---
 
 ### Tech Stack & Environment
 
+![Web Pentesting](https://img.shields.io/badge/Web_Pentesting-1F2937?style=for-the-badge)
 ![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
