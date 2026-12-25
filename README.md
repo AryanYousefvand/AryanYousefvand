@@ -11,10 +11,10 @@ I assess web applications for security vulnerabilities, build Python backend ser
 ### Core Focus
 
 - **Web Pentesting:** Web application security assessment, OWASP Top 10 testing, and Burp Suite analysis
-- **Python Developing:** Clean, maintainable backend services, scripting, and automation
-- **Linux:** Server administration, command-line workflows, and deployment environments
+- **Python Developing:** Clean, maintainable backend services, python applications and scripting
+- **Linux:** Linux user/lover, command-line workflows, and deployment environments
 - **Telegram Bot Development:** Automated bots, webhook-driven services, and backend integrations
-- **FastAPI:** High-performance REST APIs and modern backend services
+- **FastAPI:** High-performanceand modern backend services - (beginner)
 
 ---
 
